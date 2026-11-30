@@ -50,7 +50,7 @@ export function renderHud(ctx, game) {
   ctx.fillStyle = TEXT;
   ctx.font = 'bold 15px Georgia, serif';
   ctx.textAlign = 'center';
-  ctx.fillText(`Day ${game.day} of ${NIGHTS_TO_WIN} — ${game.phase.toUpperCase()}`, VIEW_W / 2, 28);
+  ctx.fillText(`Day ${Math.min(game.day, NIGHTS_TO_WIN)} of ${NIGHTS_TO_WIN} — ${game.phase.toUpperCase()}`, VIEW_W / 2, 28);
   // Dial: a dot travels the arc as the cycle turns.
   const frac = game.clock / CYCLE_LENGTH;
   const dx = VIEW_W / 2 - 100 + frac * 200;
