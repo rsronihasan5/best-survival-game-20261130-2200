@@ -1,0 +1,27 @@
+/* Glowcap Hollow — page chrome in the same wood-and-moss palette as the game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #141a0e; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #f2e6c8;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 4px solid #8a5a2b;
+  border-radius: 6px;
+  background: #1d2b12;
+  image-rendering: pixelated;
+  cursor: crosshair;
+}
+.hint {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #cbb98a;
+}
